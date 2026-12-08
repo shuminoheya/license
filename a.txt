@@ -94,7 +94,7 @@
       <p><strong>お問い合わせ：</strong> 異議申し立て（カウンター通知）や本件に関するご連絡は、[連絡先メールアドレス] までお問い合わせください。</p>
     </div>
 
-    <a href="https://www.copyright.gov/dmca-directory/" class="back-link">&larr; トップページへ戻る</a>
+    <a href="https://www.copyright.gov/" class="back-link">&larr; トップページへ戻る</a>
   </div>
 
 </body>
