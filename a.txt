@@ -1,6 +1,4 @@
-    <meta charset="UTF-8">
-
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
@@ -91,7 +89,7 @@
     <div class="info-box">
       <p><strong>対象URL / 識別ID：</strong> [touhokyusakuに関するfileファイル]</p>
       <p><strong>対応日：</strong> 2026年12月8日</p>
-      <p><strong>お問い合わせ：</strong> 異議申し立て（カウンター通知）や本件に関するご連絡は、[連絡先メールアドレス] までお問い合わせください。</p>
+      <p><strong>お問い合わせ：</strong> 異議申し立て（カウンター通知）や本件に関するご連絡は、報告フォームまでお問い合わせください。</p>
     </div>
 
     <a href="https://www.copyright.gov/" class="back-link">&larr; トップページへ戻る</a>
